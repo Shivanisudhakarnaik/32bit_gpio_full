@@ -1,0 +1,137 @@
+$date
+     Mar 02, 2026       18:06:41
+$end
+
+$version
+ SystemC 2.3.4-Accellera --- Feb 19 2026 12:33:25
+$end
+
+$timescale
+     1 ns
+$end
+
+$scope module SystemC $end
+$var wire   32  aaaaa  IODIR [31:0]  $end
+$var wire   32  aaaab  IOSET [31:0]  $end
+$var wire   32  aaaac  IOCLR [31:0]  $end
+$var wire   32  aaaad  EXT_DRIVE [31:0]  $end
+$var wire   32  aaaae  IOPIN [31:0]  $end
+$var wire   32  aaaaf  TEST_MODE [31:0]  $end
+$var wire   32  aaaag  TEST_WRITE [31:0]  $end
+$var wire   32  aaaah  INTERNAL_DIR_REG [31:0]  $end
+$var wire   32  aaaai  INTERNAL_OUT_LATCH [31:0]  $end
+$upscope $end
+$enddefinitions  $end
+
+$comment
+All initial values are dumped below at time 0 sec = 0 timescale units.
+$end
+
+$dumpvars
+b0 aaaaa
+b0 aaaab
+b0 aaaac
+b0 aaaad
+b0 aaaae
+b0 aaaaf
+b0 aaaag
+b0 aaaah
+b0 aaaai
+$end
+
+#20
+b1 aaaad
+b1 aaaae
+
+#30
+b0 aaaad
+b0 aaaae
+
+#40
+b1 aaaaa
+b1 aaaah
+
+#50
+b1 aaaab
+b1 aaaae
+b1 aaaai
+
+#60
+b0 aaaab
+
+#70
+b1 aaaac
+b0 aaaae
+b0 aaaai
+
+#80
+b0 aaaac
+
+#90
+b1 aaaab
+b1 aaaae
+b1 aaaai
+
+#100
+b0 aaaab
+
+#120
+b1 aaaac
+b0 aaaae
+b0 aaaai
+
+#130
+b0 aaaac
+
+#150
+b0 aaaaa
+b0 aaaah
+
+#160
+b1 aaaad
+b1 aaaae
+
+#170
+b1 aaaab
+
+#180
+b0 aaaab
+
+#190
+b1 aaaac
+
+#200
+b0 aaaac
+
+#210
+b1 aaaaa
+b0 aaaae
+b1 aaaah
+
+#220
+b1 aaaab
+b1 aaaac
+
+#230
+b0 aaaab
+b0 aaaac
+
+#240
+b1 aaaab
+b1 aaaac
+
+#250
+b0 aaaab
+b0 aaaac
+
+#260
+b1 aaaae
+b1 aaaaf
+b1 aaaag
+b1 aaaai
+
+#270
+b0 aaaaf
+b0 aaaag
+
+#500
